@@ -1,0 +1,26 @@
+{
+    "Food": [
+        {
+            "name": "Groceries",
+            "price": 45.50
+        }
+    ],
+    "Bills": [
+        {
+            "name": "Internet",
+            "price": 60.00
+        }
+    ],
+    "Gas": [
+        {
+            "name": "Gas",
+            "price": 35.00
+        }
+    ],
+    "Entertainment": [
+        {
+            "name": "Movie",
+            "price": 15.00
+        }
+    ]
+}
